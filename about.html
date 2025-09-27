@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us • Office Plus Uganda</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <script defer src="js/script.js"></script>
+  <style>
+    .about-hero{padding:32px 0 12px}
+    .about-grid{display:grid;grid-template-columns:1fr;gap:16px;padding:16px 0}
+    .about-card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:16px}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:8px}
+    .stat{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:12px;text-align:center}
+    @media(min-width:900px){.about-grid{grid-template-columns:1.2fr .8fr}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Office Plus Uganda</a>
+      <nav class="nav" aria-label="Primary">
+        <ul class="menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a class="active" href="about.html">About</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="about-hero reveal" style="margin-bottom:32px;">
+      <h1>About Office Plus Uganda</h1>
+      <p>We are a Kampala-based retailer offering quality office furniture: desks, chairs, storage and seating, with delivery and installation services. Our goal is to transform Ugandan workspaces with modern, ergonomic, and stylish solutions.</p>
+      <div class="about-highlight">
+        <span class="about-icon">🏆</span>
+        <span class="about-icon">🪑</span>
+        <span class="about-icon">🚚</span>
+        <span class="about-icon">🎨</span>
+      </div>
+    </section>
+
+    <section class="about-grid reveal" style="display:grid;grid-template-columns:repeat(3,1fr);gap:32px;">
+      <div class="about-card card-animate-left" style="border:2px solid var(--accent);box-shadow:0 4px 24px rgba(44,62,80,0.10);border-radius:18px;justify-self:left;">
+        <h2>Our Mission</h2>
+        <p>To furnish Uganda’s workplaces with ergonomic, durable and stylish furniture that empowers productivity and comfort.</p>
+      </div>
+      <div class="about-card card-animate-center" style="border:2px solid var(--brand-600);box-shadow:0 4px 24px rgba(13,148,136,0.10);border-radius:18px;justify-self:center;">
+        <h2>Our Vision</h2>
+        <p>To be Uganda’s leading provider of innovative office furniture, transforming workspaces for success and well-being.</p>
+      </div>
+      <div class="about-card card-animate-right" style="border:2px solid var(--brand);box-shadow:0 4px 24px rgba(15,118,110,0.10);border-radius:18px;justify-self:right;">
+        <h2>Our Values</h2>
+        <ul style="margin-bottom:18px;">
+          <li><strong>Quality:</strong> We deliver only the best products for our clients.</li>
+          <li><strong>Integrity:</strong> Honest service and transparent pricing.</li>
+          <li><strong>Customer Focus:</strong> Your satisfaction is our priority.</li>
+          <li><strong>Innovation:</strong> Modern designs and custom solutions.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="stats reveal" style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:32px 0;">
+      <div class="stat card-animate" style="border:2px solid var(--accent);border-radius:16px;box-shadow:0 2px 12px rgba(245,158,11,.09);background:linear-gradient(120deg,#e0f2fe 0%,#fefce8 100%);animation:cardFadeIn 1.6s cubic-bezier(.4,1.4,.6,1) backwards;">
+        <span style="font-size:2em;font-weight:700;"><span class="count" data-target="10">0</span>+</span><br>Years Experience
+      </div>
+      <div class="stat card-animate" style="border:2px solid var(--brand-600);border-radius:16px;box-shadow:0 2px 12px rgba(13,148,136,.09);background:linear-gradient(120deg,#e0f2fe 0%,#fefce8 100%);animation:cardFadeIn 1.8s cubic-bezier(.4,1.4,.6,1) backwards;">
+        <span style="font-size:2em;font-weight:700;"><span class="count" data-target="500">0</span>+</span><br>Happy Clients
+      </div>
+      <div class="stat card-animate" style="border:2px solid var(--brand);border-radius:16px;box-shadow:0 2px 12px rgba(15,118,110,.09);background:linear-gradient(120deg,#e0f2fe 0%,#fefce8 100%);animation:cardFadeIn 2s cubic-bezier(.4,1.4,.6,1) backwards;">
+        <span style="font-size:2em;font-weight:700;"><span class="count" data-target="1000">0</span>+</span><br>Products Delivered
+      </div>
+    </section>
+
+    <section class="team-section reveal" style="margin-bottom:32px;">
+      <div class="about-card card-animate" style="border:2px solid var(--border);border-radius:18px;box-shadow:0 2px 12px rgba(44,62,80,0.07);animation:cardFadeIn 2.2s cubic-bezier(.4,1.4,.6,1) backwards;">
+        <h2>Meet Our Team</h2>
+        <ul class="team-list">
+          <li><strong>Emmanuel Arinaitwe</strong> – Founder & CEO</li>
+          <li><strong>Sarah N.</strong> – Sales Manager</li>
+          <li><strong>John K.</strong> – Operations Lead</li>
+          <li><strong>Grace T.</strong> – Customer Support</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="visit-section reveal" style="margin-bottom:32px;">
+      <div class="about-card card-animate" style="border:2px solid var(--brand-600);border-radius:18px;box-shadow:0 2px 12px rgba(13,148,136,.09);animation:cardFadeIn 2.4s cubic-bezier(.4,1.4,.6,1) backwards;">
+        <h2>Visit Us</h2>
+        <p><strong>Address:</strong> Ndeeba Masaka Road, Kampala, Uganda</p>
+        <p><strong>Phone:</strong> <a href="tel:+256744267880">0744267880</a> / <a href="tel:+256756515622">0756515622</a></p>
+        <p><strong>Email:</strong> <a href="mailto:officeplus140@gmail.com">officeplus140@gmail.com</a></p>
+  <div class="map-wrapper" style="margin-top:18px;"><iframe title="Google Map" src="https://www.google.com/maps?q=Ndeeba%20Masaka%20Road%2C%20Kampala&output=embed" loading="lazy" style="width:100%;height:320px;border-radius:12px;border:1px solid var(--border);"></iframe></div>
+      </div>
+    </section>
+
+    <section class="company-highlights reveal" style="margin-bottom:32px;">
+      <div class="about-card card-animate" style="border:2px solid var(--accent);border-radius:18px;box-shadow:0 2px 12px rgba(245,158,11,.09);animation:cardFadeIn 2.6s cubic-bezier(.4,1.4,.6,1) backwards;">
+        <h2>Why Choose Us?</h2>
+        <ul>
+          <li>Free delivery and installation within Kampala</li>
+          <li>Custom furniture solutions for your workspace</li>
+          <li>Fast turnaround and responsive support</li>
+          <li>Modern designs and premium materials</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating WhatsApp Icon Button with Image -->
+  <a href="https://wa.me/256744267880?text=Hello%20Office%20Plus%20Uganda" class="fab fab-whatsapp" aria-label="WhatsApp" target="_blank" rel="noopener">
+    <img src="images/whatsapp-icon.png" alt="WhatsApp" style="width:32px;height:32px;display:block;" />
+  </a>
+  <!-- Floating Call Icon Button -->
+  <a href="tel:+256756515622" class="fab fab-call" aria-label="Call">
+    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <circle cx="16" cy="16" r="16" fill="#0d9488"/>
+      <path d="M22.3 20.7l-2.2-2.2c-.3-.3-.7-.3-1 0l-1.1 1.1c-2.1-1-3.8-2.7-4.8-4.8l1.1-1.1c.3-.3.3-.7 0-1l-2.2-2.2c-.3-.3-.7-.3-1 0l-1.1 1.1c-.3.3-.5.7-.5 1.1 0 5.1 4.1 9.2 9.2 9.2.4 0 .8-.2 1.1-.5l1.1-1.1c.3-.3.3-.7 0-1z" fill="#fff"/>
+    </svg>
+  </a>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid" style="position:relative;">
+        <!-- Social Media Links (vertical, left margin) -->
+        <div class="social-links" style="position:absolute;left:0;top:0;display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-width:44px;">
+          <h4 style="margin-bottom:6px;font-size:1em;">Follow Us</h4>
+          <a href="https://www.tiktok.com/@yourusername" class="social-icon" aria-label="TikTok" target="_blank" rel="noopener" title="TikTok">
+            <svg width="26" height="26" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="24" fill="#000"/><path d="M32.5 19.5c-1.7 0-3.1-1.4-3.1-3.1V12h-4.2v15.2c0 1.7-1.4 3.1-3.1 3.1s-3.1-1.4-3.1-3.1 1.4-3.1 3.1-3.1c.2 0 .4 0 .6.1v-4.3c-.2 0-.4-.1-.6-.1-4.1 0-7.4 3.3-7.4 7.4s3.3 7.4 7.4 7.4 7.4-3.3 7.4-7.4V23c1.1.7 2.4 1.1 3.8 1.1h.4v-4.6h-.4z" fill="#fff"/></svg>
+          </a>
+          <a href="https://x.com/Emmanuel%20Samanya" class="social-icon" aria-label="X" target="_blank" rel="noopener" title="X (Twitter)">
+            <svg width="26" height="26" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="24" fill="#000"/><path d="M16 16h4.2l4.2 5.7L28.6 16H32l-6.2 8.3L32 32h-4.2l-4.2-5.7L19.4 32H16l6.2-8.3L16 16z" fill="#fff"/></svg>
+          </a>
+          <a href="https://instagram.com/yourusername" class="social-icon" aria-label="Instagram" target="_blank" rel="noopener" title="Instagram">
+            <svg width="26" height="26" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="24" fill="#E1306C"/><rect x="15" y="15" width="18" height="18" rx="5" fill="#fff"/><circle cx="24" cy="24" r="5" fill="#E1306C"/><circle cx="31" cy="17" r="1.5" fill="#E1306C"/></svg>
+          </a>
+          <a href="https://facebook.com/Emmanuel%20Samanya" class="social-icon" aria-label="Facebook" target="_blank" rel="noopener" title="Facebook">
+            <svg width="26" height="26" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="24" fill="#1877F3"/><path d="M26.7 34V24.7h3.1l.5-3.6h-3.6v-2.3c0-1 .3-1.7 1.7-1.7h1.9V14c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4h-2.8v3.6h2.8V34h3.1z" fill="#fff"/></svg>
+          </a>
+          <a href="https://t.me/yourusername" class="social-icon" aria-label="Telegram" target="_blank" rel="noopener" title="Telegram">
+            <svg width="26" height="26" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="24" fill="#229ED9"/><path d="M34.2 15.7l-3.2 15.1c-.2.8-.7 1-1.4.6l-4-3-1.9 1.8c-.2.2-.3.3-.7.3l.2-2.3 8.3-7.5c.4-.3-.1-.5-.6-.2l-10.2 6.4-2.2-.7c-.8-.2-.8-.8.2-1.2l15.2-5.9c.7-.3 1.3.2 1.1 1z" fill="#fff"/></svg>
+          </a>
+        </div>
+        <!-- ...existing code... -->
+        <div style="margin-left:70px;width:100%;">
+          <div class="footer-grid">
+            <div>
+              <h4>Office Plus Uganda</h4>
+              <p>Ndeeba Masaka Road, Kampala, Uganda</p>
+              <p><a href="mailto:officeplus140@gmail.com">officeplus140@gmail.com</a></p>
+              <p><a href="tel:+256744267880">0744267880</a> / <a href="tel:+256756515622">0756515622</a></p>
+            </div>
+            <div>
+              <h4>Explore</h4>
+              <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4>Categories</h4>
+              <ul>
+                <li><a href="executive-desk.html">Desks</a></li>
+                <li><a href="operator-chair.html">Chairs</a></li>
+                <li><a href="wardrobes.html">Storage</a></li>
+                <li><a href="lounge-seating.html">Seating</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="copyright">&copy; <span id="year"></span> Office Plus Uganda. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
+
